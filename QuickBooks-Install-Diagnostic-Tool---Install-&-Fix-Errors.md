@@ -1,6 +1,6 @@
 **# What is QuickBooks Install Diagnostic Tool?**
 
-The QuickBooks Install Diagnostic Tool has been designed to manage issues that come up during the installation of QuickBooks desktop. It also deals with issues that can happen due to .NET Framework, the MSXML and C++. Many Microsoft core components are required for proper functioning of QuickBooks software, which is why QuickBooks diagnostic tool becomes a requirement to tackle with issues related to these components. The best thing about this tool is that it resolves the errors automatically. Downloading and running QBInstall tool can fix a lot of issues that can be experienced while installing the accounting software.
+The [QuickBooks Install Diagnostic Tool](https://qasolved.com/download-quickbooks-install-diagnostic-tool/) has been designed to manage issues that come up during the installation of QuickBooks desktop. It also deals with issues that can happen due to .NET Framework, the MSXML and C++. Many Microsoft core components are required for proper functioning of QuickBooks software, which is why QuickBooks diagnostic tool becomes a requirement to tackle with issues related to these components. The best thing about this tool is that it resolves the errors automatically. Downloading and running QBInstall tool can fix a lot of issues that can be experienced while installing the accounting software.
 
 **## Benefits of using QuickBooks Install Diagnostic Tool**
 
